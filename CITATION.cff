@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "US dollar tokens held by their own token contracts on eight networks (27 December 2026), with USDT burns and repayments"
+type: dataset
+authors:
+  - family-names: "Richardson"
+    given-names: "Marcus"
+    affiliation: "AceChange"
+date-released: 2026-12-27
+version: "1.0"
+license: CC-BY-4.0
+url: "https://www.acechange.io/sent-usdt-to-contract-address/"
+keywords:
+  - stablecoin
+  - USDT
+  - ERC-20
+  - TRC-20
+  - token contract address
+  - blockchain data
+abstract: "Four CSV files built from public blockchain data: balances that 76 dollar-pegged tokens hold at their own contract address on eight networks on 27 December 2026; 79 events in which USDT held by the USDT contract was destroyed; 87 repayments on TRON, each exactly 90% of an earlier transfer; and USDT sent to the contract per year, 2022 to 2026."
